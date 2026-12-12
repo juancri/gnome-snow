@@ -18,7 +18,7 @@ el escritorio y se acumulan encima de las ventanas y en la base de cada monitor.
 ```sh
 ./install.sh                     # enlaza la carpeta en ~/.local/share/gnome-shell/extensions
 # En Wayland: cerrar sesión y volver a entrar (solo la primera vez)
-gnome-extensions enable gnome-snow@sandbox.local
+gnome-extensions enable gnome-snow@juancri.com
 ```
 
 Después de cambiar `snow.js`, `quickToggle.js` o el esquema, basta con:
@@ -50,7 +50,7 @@ journalctl -f -o cat /usr/bin/gnome-shell
 - **Ajustes rápidos** (menú de arriba a la derecha): toggle "Nieve" para encender
   o apagar. La flecha abre un deslizador de cantidad y las opciones "Limpiar nieve
   acumulada" y "Preferencias".
-- **Preferencias** (`gnome-extensions prefs gnome-snow@sandbox.local`): cantidad,
+- **Preferencias** (`gnome-extensions prefs gnome-snow@juancri.com`): cantidad,
   tamaño de los copos, proporción de copos ❄, velocidad de caída, viento, dónde se
   acumula, rapidez de acumulación y altura máxima de los montones. Los cambios se
   aplican en vivo.
@@ -65,3 +65,7 @@ el objeto `K` al principio de `snow.js`.
 - `quickToggle.js`: toggle y menú en los Ajustes rápidos.
 - `prefs.js`: ventana de preferencias (libadwaita).
 - `schemas/`: esquema GSettings. `install.sh` lo compila.
+
+## Licencia
+
+GPL-2.0-or-later. Ver `LICENSE`.

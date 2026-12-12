@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
 // Toggle "Nieve" en los Ajustes rápidos, con un menú que tiene un deslizador
 // para la cantidad de nieve y accesos a limpiar la nieve y a las preferencias.
 

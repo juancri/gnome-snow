@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
 // GNOME Snow: nieve al estilo xsnow para GNOME Shell (Wayland y X11).
 //
 //   snow.js         motor de la nieve (copos, montones, colisiones)
