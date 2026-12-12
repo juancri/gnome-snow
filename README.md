@@ -15,28 +15,41 @@ el escritorio y se acumulan encima de las ventanas y en la base de cada monitor.
 
 ## Instalación
 
+Desde extensions.gnome.org (cuando esté publicada), o desde el código para
+desarrollo:
+
 ```sh
-./install.sh                     # enlaza la carpeta en ~/.local/share/gnome-shell/extensions
+./install.sh                     # instala en ~/.local/share/gnome-shell/extensions (modo desarrollo)
 # En Wayland: cerrar sesión y volver a entrar (solo la primera vez)
 gnome-extensions enable gnome-snow@juancri.com
 ```
 
-Después de cambiar `snow.js`, `quickToggle.js` o el esquema, basta con:
+## Desarrollo
+
+`install.sh` crea la carpeta de la extensión con enlaces a este repositorio y
+usa como `extension.js` el cargador de `dev/`. Ese cargador importa `snow.js` y
+`quickToggle.js` con su fecha de modificación en la URL, así que después de
+cambiar esos archivos o el esquema basta con:
 
 ```sh
 ./reload.sh
 ```
 
-`extension.js` es un cargador que importa los demás módulos con su fecha de
-modificación en la URL, así que al desactivar y activar se carga el código nuevo.
-Los cambios en `extension.js` o `metadata.json` sí requieren cerrar sesión. La
-ventana de preferencias (`prefs.js`) se carga de nuevo cada vez que se abre.
+Los cambios en `extension.js`, `dev/extension.js` o `metadata.json` sí requieren
+cerrar sesión. La ventana de preferencias (`prefs.js`) se carga de nuevo cada vez
+que se abre.
 
 Para probar sin tocar tu sesión, puedes abrir una shell anidada en una ventana
 (necesita el paquete `mutter-devkit`):
 
 ```sh
 dbus-run-session gnome-shell --devkit --wayland
+```
+
+Para generar el `.zip` publicable (sin el cargador de desarrollo):
+
+```sh
+./pack.sh                        # deja el archivo en dist/
 ```
 
 Logs:
@@ -61,10 +74,12 @@ el objeto `K` al principio de `snow.js`.
 ## Archivos
 
 - `extension.js`: activa y desactiva la extensión según el ajuste `enabled`.
+- `dev/extension.js`: cargador con recarga en caliente, solo para desarrollo.
 - `snow.js`: motor de la nieve (copos, montones, colisiones con ventanas).
 - `quickToggle.js`: toggle y menú en los Ajustes rápidos.
 - `prefs.js`: ventana de preferencias (libadwaita).
 - `schemas/`: esquema GSettings. `install.sh` lo compila.
+- `install.sh`, `reload.sh`, `pack.sh`: instalar para desarrollo, recargar y empaquetar.
 
 ## Licencia
 
