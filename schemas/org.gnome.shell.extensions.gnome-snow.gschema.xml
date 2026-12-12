@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.gnome-snow" path="/org/gnome/shell/extensions/gnome-snow/">
+    <key name="enabled" type="b">
+      <default>true</default>
+      <summary>Nieve activada</summary>
+    </key>
+    <key name="snow-amount" type="d">
+      <range min="0" max="500"/>
+      <default>100</default>
+      <summary>Cantidad de copos, en porcentaje de la densidad normal</summary>
+    </key>
+    <key name="glyph-chance" type="d">
+      <range min="0" max="100"/>
+      <default>5</default>
+      <summary>Porcentaje de copos dibujados como ❄</summary>
+    </key>
+    <key name="flake-size" type="d">
+      <range min="0.5" max="4"/>
+      <default>1</default>
+      <summary>Multiplicador del tamaño de los copos</summary>
+    </key>
+    <key name="fall-speed" type="d">
+      <range min="0.2" max="4"/>
+      <default>1</default>
+      <summary>Multiplicador de la velocidad de caída</summary>
+    </key>
+    <key name="wind" type="d">
+      <range min="0" max="150"/>
+      <default>25</default>
+      <summary>Fuerza del viento (px/s)</summary>
+    </key>
+    <key name="flakes-behind-windows" type="b">
+      <default>false</default>
+      <summary>Los copos caen detrás de las ventanas en vez de chocar con ellas</summary>
+    </key>
+    <key name="accumulate-windows" type="b">
+      <default>true</default>
+      <summary>Acumular nieve sobre las ventanas</summary>
+    </key>
+    <key name="accumulate-floor" type="b">
+      <default>true</default>
+      <summary>Acumular nieve en la base de la pantalla</summary>
+    </key>
+    <key name="accumulation" type="d">
+      <range min="0.1" max="10"/>
+      <default>1</default>
+      <summary>Rapidez de acumulación</summary>
+    </key>
+    <key name="window-pile-max" type="d">
+      <range min="5" max="100"/>
+      <default>30</default>
+      <summary>Altura máxima de la nieve sobre las ventanas (px)</summary>
+    </key>
+    <key name="floor-pile-max" type="d">
+      <range min="5" max="300"/>
+      <default>80</default>
+      <summary>Altura máxima de la nieve en la base (px)</summary>
+    </key>
+  </schema>
+</schemalist>

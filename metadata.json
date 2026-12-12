@@ -1,0 +1,16 @@
+{
+  "uuid": "gnome-snow@sandbox.local",
+  "name": "GNOME Snow",
+  "description": "Nieve que cae sobre el escritorio y se acumula encima de las ventanas y en la base de la pantalla, al estilo xsnow.",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
+  "version": 2,
+  "settings-schema": "org.gnome.shell.extensions.gnome-snow"
+}
